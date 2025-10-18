@@ -1,73 +1,82 @@
-# Welcome to your Lovable project
 
-## Project info
+# 🏢 Company Catalyst
 
-**URL**: https://lovable.dev/projects/d189e170-5939-437f-a305-bb78c7410a52
+A modern, responsive company website built using **React + Vite**, designed for performance, scalability, and a professional user experience.  
+This project serves as a digital presence for showcasing company products, services, and team, with clean UI and optimized loading speed.
 
-## How can I edit this code?
+---
 
-There are several ways of editing your application.
+## 🚀 Features
 
-**Use Lovable**
+- ⚡ **Fast & Responsive UI** built with React + Vite  
+- 🎨 **Modern Design** with smooth animations and alignment  
+- 🌐 **Cross-browser Compatibility**  
+- 💬 **Dynamic Components** for easy customization  
+- 🧩 **Modular Code Structure** for scalability  
+- 🛡️ **Clean & Secure Codebase** (removed all third-party branding/logos)
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/d189e170-5939-437f-a305-bb78c7410a52) and start prompting.
+---
 
-Changes made via Lovable will be committed automatically to this repo.
+## 🧠 Tech Stack
 
-**Use your preferred IDE**
+| Category | Technology |
+|-----------|-------------|
+| Frontend | React, Vite, JavaScript, HTML5, CSS3 |
+| Styling | TailwindCSS / SCSS (depending on setup) |
+| Deployment | Netlify / Vercel / GitHub Pages |
+| Version Control | Git + GitHub |
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+---
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+## ⚙️ Installation & Setup
 
-Follow these steps:
+```bash
+# 1️⃣ Clone the repository
+git clone https://github.com/chakrinani/Company.git
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+# 2️⃣ Go to the project directory
+cd Company
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+# 3️⃣ Install dependencies
+npm install
 
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+# 4️⃣ Run the app locally
 npm run dev
+````
+
+Then open [http://localhost:5173](http://localhost:5173) (or the URL shown in terminal) to view it in your browser.
+
+---
+
+## 📁 Folder Structure
+
+```
+company-catalyst-73-main/
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── assets/
+│   ├── App.jsx
+│   ├── main.jsx
+├── public/
+├── package.json
+├── vite.config.js
+└── README.md
 ```
 
-**Edit a file directly in GitHub**
+---
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## 🧑‍💻 Author
 
-**Use GitHub Codespaces**
+**Nani Chakravarthi**
+📧 [chakrinani@gmail.com](mailto:chakrinani@gmail.com)
+🔗 [GitHub](https://github.com/chakrinani) | [LinkedIn](https://linkedin.com/in/chakrinani) | [Portfolio](https://chakrinani.github.io)
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+---
 
-## What technologies are used for this project?
+## 🛠️ License
 
-This project is built with:
+This project is open-source and available under the **MIT License**.
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+---
 
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/d189e170-5939-437f-a305-bb78c7410a52) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
